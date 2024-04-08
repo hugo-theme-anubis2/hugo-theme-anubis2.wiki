@@ -10,4 +10,4 @@
 
 [Full Features](_Features)
 
-- [Social Icons](SocialIcons)
+- [Social Icons](Social-Icons)
