@@ -8,6 +8,9 @@
 
   - [Full Configurations](https://github.com/Junyi-99/hugo-theme-anubis2/wiki/Configuration-Example#full-configurations)
 
+  - [Markdown Suggestions](Markdown-Suggestions)
+
+
 ### Full Features
 
 - [Social Icons](Social-Icons)
