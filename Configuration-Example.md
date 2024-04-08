@@ -1,0 +1,9 @@
+# Minimum Configuration
+
+```toml
+
+```
+
+```yaml
+
+```
