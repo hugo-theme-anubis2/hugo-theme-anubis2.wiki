@@ -1,4 +1,13 @@
 [Get Started](_GetStarted)
 
-- [Full Features](_Features)
- - [Social Icons](SocialIcons)
+- [Installation](_Installation)
+
+- [Configuration Example](https://github.com/Junyi-99/hugo-theme-anubis2/wiki/Configuration-Example)
+
+  - [Mininum Configuration](https://github.com/Junyi-99/hugo-theme-anubis2/wiki/Configuration-Example#minimum-configuration)
+
+  - [Full Configurations](https://github.com/Junyi-99/hugo-theme-anubis2/wiki/Configuration-Example#full-configurations)
+
+[Full Features](_Features)
+
+- [Social Icons](SocialIcons)
