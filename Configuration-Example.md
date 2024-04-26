@@ -8,8 +8,15 @@ languageCode = "en-us"
 theme = "anubis2"
 title = "Anubis2 Demo Site"
 
-[params]
-author = "Junyi"
+[author]
+name = "Junyi"
+
+[markup.goldmark.renderer]
+unsafe = true # true | false; Enable unsafe mode to have a better experience
+
+[markup.highlight]
+style = 'base16-snazzy' # Highlight.js style
+
 ```
 
 Based on this minimal configuration, you can add some configurations to enable Anubis2's features.
@@ -17,48 +24,51 @@ Based on this minimal configuration, you can add some configurations to enable A
 # Full Configurations
 
 ```toml
-baseURL = "https://hugo-theme-anubis2.netlify.app/"
-languageCode = "en-us"
-theme = "anubis2"
-title = "Anubis2 Demo Site"
+baseURL = 'https://localhost:1313/'
+languageCode = 'en-us'
+theme = 'anubis2'
+title = 'My New Hugo Site'
+
+[author]
+name = "Junyi"
+# email  = "me@junyi.dev"
+# location = "Singapore"
+
+[menu]
+[[menu.main]]
+name = "Home"
+pageRef = "/"
+weight = 1
+
+[[menu.main]]
+name = "Posts"
+url = "/posts/"
+weight = 2
 
 [params]
-author = "Junyi"
-# description = "Anubis2 is another simple minimalist theme for Hugo blog engine."
-# dateFormat = "2006-01-02"
-paginationSinglePost = true # true, false (default: false)
-colorTheme = "auto"         # "auto", "light", "dark" (default: "auto")
-colorThemeSwitcher = true   # true, false (default: false)
+# readMore = false # true | false; Showing readmore link in the list of posts; default: false
+# readNextPosts = 3 # Number of posts to show in the "Read Next" section; default: 3
+# colorTheme = "auto" # "auto" | "light" | "dark"; default: "auto"
+# colorThemeSwitcher = true # true | false; Showing color theme switcher in top of the site; default: false
+# toc = true # true | false; Showing table of contents in the post; default: true
+# math = false # true | false; Enable MathJax; default: false; You can enable MathJax in the post by adding math: true in a post's metadata section.
 
-readMore = false            # show "read more" link (default: false)
-readNextPosts = 2           # 
-copyCodeButton = true       # enable 'copy' code button (default: false)
-rssAsSocialIcon = true      # show RSS button
-# locale = "en-us"
-mathjax = false             # enable `mathjax` to show math equations, disable it to speedup your website loading. (default: false)
-toc = true                  # enable "Table of Contents" (default: false)
+# check more social icons at https://github.com/Junyi-99/hugo-theme-anubis2/wiki/Social-Icons
+# social = [
+#     { id="github", name="Junyi-99" },
+#     { id="linkedin", url="https://www.linkedin.com/in/junyi-99/" },
+# ]
 
-# GiscusRepo = "Junyi-99/hugo-theme-anubis2"
-# GiscusRepoId = "R_kgDOLEp76Q"
-# GiscusCategory = "General"
-# GiscusCategoryId = "DIC_kwDOLEp76c4CcbPS"
-# GiscusLazyLoad = false
-# GiscusDataMapping = "pathname"
+# rssIcon = true # true | false; Showing RSS icon; default: true
 
-# [[params.social]]
-# id = "docs"
-# url = "https://gohugo.io/documentation/"
+# [taxonomies]
+# tag = "tags" # This allows you to use the "tags" in your markdown metadata
 
-# [[params.social]]
-# id = "github"
-# url = "https://github.com/Junyi-99/hugo-theme-anubis2"
+[markup.goldmark.renderer]
+unsafe = true # true | false; Enable unsafe mode to have a better experience
 
-# [params.UmamiAnalytics]
-# enabled = true
-# dnt = false
-# id = "e4f661ff-9a8c-49d4-b3cc-2efe553e3973"                                            # Website ID
-# datacache = false
-# url = "https://eu.umami.is/script.js"
-# shareUrl = "https://eu.umami.is/share/RIETUMwZn4IBMIr8/hugo-theme-anubis2.netlify.app"
+[markup.highlight]
+style = 'base16-snazzy' # Highlight.js style
+
 ```
 
